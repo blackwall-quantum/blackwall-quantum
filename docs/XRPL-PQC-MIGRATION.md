@@ -1,7 +1,7 @@
 # Post-Quantum Cryptography for the XRP Ledger: A Migration Bridge
 
 **Author:** Terry Gonyou — Blackwall Quantum (github.com/blackwall-quantum)
-**Contact:** tgonyou2@binghamton.edu
+**Contact:** greyhatcyberpunk@gmail.com
 **Date:** December 4, 2026
 **Source labs:** https://github.com/blackwall-quantum/blackwall-quantum
 
