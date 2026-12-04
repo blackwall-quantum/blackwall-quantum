@@ -1,0 +1,15 @@
+Circuit:
+     ┌───┐     ┌─┐   
+q_0: ┤ H ├──■──┤M├───
+     └───┘┌─┴─┐└╥┘┌─┐
+q_1: ─────┤ X ├─╫─┤M├
+          └───┘ ║ └╥┘
+c: 2/═══════════╩══╩═
+                0  1 
+
+Measurement counts (1024 shots):
+  00: 490
+  11: 534
+
+P(00) = 0.479   P(11) = 0.521   P(other) = 0.000
+BELL STATE VERIFIED: qubits are entangled (|00> + |11>) / sqrt(2).
