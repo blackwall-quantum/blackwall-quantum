@@ -1,0 +1,19 @@
+liboqs version: 0.16.0
+
+=== ML-KEM-768 key encapsulation ===
+Algorithm details: NIST level 3 | length of shared secret: 32 bytes
+Ciphertext length: 1088 bytes
+Alice's shared secret: f78231ef17f43b4362ef89ff9a313369f3ff07b9e0117719cb399dd782f48d08
+Bob's   shared secret: f78231ef17f43b4362ef89ff9a313369f3ff07b9e0117719cb399dd782f48d08
+Shared secrets match: True
+ML-KEM-768 ROUND TRIP VERIFIED.
+
+=== ML-DSA-65 digital signature ===
+Algorithm details: NIST level 3
+Message: Blackwall quantum research test - ML-DSA-65
+Signature length: 3309 bytes
+Signature verifies: True
+Tampered message verifies (must be False): False
+ML-DSA-65 SIGN / VERIFY ROUND TRIP VERIFIED.
+
+ALL PQC ROUND TRIPS PASSED.
