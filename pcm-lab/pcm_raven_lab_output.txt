@@ -1,0 +1,24 @@
+MODEL: 8 -> 16 -> 2 MLP, 178 weights, trained 30 epochs on 2000 synthetic flows
+FLOATING-POINT reference accuracy (test, n=500): 0.9300
+
+PCM (aihwkit PCMLikeNoiseModel, g_max=25.0) — WITH global drift compensation
+  accuracy t=0 (just programmed): 0.9280  (mean |logit shift| vs t=0: 0.4286)
+  accuracy t=1 hour: 0.9280  (mean |logit shift| vs t=0: 0.3624)
+  accuracy t=1 day: 0.9160  (mean |logit shift| vs t=0: 0.4366)
+  accuracy t=1 week: 0.9240  (mean |logit shift| vs t=0: 0.3972)
+
+PCM (aihwkit PCMLikeNoiseModel, g_max=25.0) — WITHOUT drift compensation
+  accuracy t=0 (just programmed): 0.9260  (mean |logit shift| vs t=0: 0.3180)
+  accuracy t=1 hour: 0.9100  (mean |logit shift| vs t=0: 1.1913)
+  accuracy t=1 day: 0.8920  (mean |logit shift| vs t=0: 1.7002)
+  accuracy t=1 week: 0.8800  (mean |logit shift| vs t=0: 1.9546)
+
+SUMMARY — test accuracy (n=500 synthetic flows)
+  floating-point reference:        0.9300
+  PCM t=0 (just programmed)   : with comp 0.9280 | no comp 0.9260
+  PCM t=1 hour                : with comp 0.9280 | no comp 0.9100
+  PCM t=1 day                 : with comp 0.9160 | no comp 0.8920
+  PCM t=1 week                : with comp 0.9240 | no comp 0.8800
+
+Drift cost at 1 week: with comp 0.4 pts, without comp 4.6 pts
+DONE — PCM Raven lab complete (simulation only, no PCM hardware).
