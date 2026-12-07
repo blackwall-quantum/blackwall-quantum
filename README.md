@@ -9,6 +9,12 @@ Two labs, each with its own Python venv so they never interfere:
 |-----|--------|-----------|
 | 1 — Qiskit (quantum computing) | `qiskit-lab/` | Build and run quantum circuits locally; ready to run on real IBM hardware once Terry creates his own free IBM ID |
 | 2 — Post-quantum cryptography | `pqc-lab/` | NIST-standard post-quantum algorithms (ML-KEM-768, ML-DSA-65) via the Open Quantum Safe library |
+## Labs
+
+1. Qiskit Bell-state lab
+2. PQC lab (ML-KEM / ML-DSA)
+3. PCM Raven lab (simulated PCM inference)
+4. Raven agent lab (autonomy + agent security)
 
 ---
 
